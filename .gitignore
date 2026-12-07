@@ -1,0 +1,66 @@
+# --- Proprietary files: never commit these -----------------------------------
+# The Windows tool and anything copied out of it (tools/extract_stub.py
+# writes the original loader stub to ~/.local/share/nesflash/ by default).
+*.exe
+*.EXE
+*.dll
+original_stub.bin
+loader_stub.bin
+nes_flash_*/
+
+# --- qmake / make ------------------------------------------------------------
+/Makefile
+/tests/Makefile
+*.o
+moc_*
+qrc_*.cpp
+ui_*.h
+.qmake.stash
+.qmake.cache
+/nesflash
+/tests/coretest
+/build/
+/build-*/
+
+# --- loader (ca65 / ld65) ----------------------------------------------------
+# resources/loader.bin is committed on purpose, so building does not need cc65.
+/loader/*.o
+/loader/*.map
+/loader/*.lst
+/loader/*.dbg
+
+# --- Debian packaging --------------------------------------------------------
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/nesflash/
+debian/nesflash.substvars
+debian/*.debhelper.log
+debian/*.debhelper
+/*.deb
+/*.buildinfo
+/*.changes
+/*.dsc
+/*.tar.gz
+/*.tar.xz
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+
+# --- Test output, ROMs and saves ---------------------------------------------
+# Game ROMs and save files are usually copyrighted; keep them out of the repo.
+*.nes
+*.sav
+*.srm
+
+# --- Editors / IDEs / OS -----------------------------------------------------
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NES Flash
+GenericName=NES Flash Cart Programmer
+Comment=Read and write NES flash cartridges (USB 0483:5751 programmer)
+Exec=nesflash
+Icon=nesflash
+Terminal=false
+Categories=Utility;Electronics;

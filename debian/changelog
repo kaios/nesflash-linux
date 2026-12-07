@@ -1,0 +1,19 @@
+nesflash (2.0.20250304-2) bookworm; urgency=medium
+
+  * Replace the loader stub copied from nes_flash_20250304.exe with nesflash's
+    own loader (loader/loader.s). tests/stubsim.py checks in a 6502
+    simulation that it makes the same hardware writes as the original.
+  * Add --stub FILE (and NESFLASH_STUB) to use another loader stub, and
+    nesflash-extract-stub to copy the original out of your own copy of the
+    exe.
+  * Replace the icon taken from the exe with a new public-domain icon (SVG
+    and PNG).
+
+ -- nesflash local build <nobody@localhost>  Mon, 07 Dec 2026 22:30:00 +0000
+
+nesflash (2.0.20250304-1) bookworm; urgency=medium
+
+  * Linux port of nes_flash_20250304.exe (Flashkit Series Client V2.0),
+    reverse engineered with Ghidra 12.2.
+
+ -- nesflash local build <nobody@localhost>  Mon, 07 Dec 2026 12:00:00 +0000

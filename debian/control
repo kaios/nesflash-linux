@@ -1,0 +1,25 @@
+Source: nesflash
+Section: electronics
+Priority: optional
+Maintainer: nesflash local build <nobody@localhost>
+Build-Depends: debhelper-compat (= 13), qtbase5-dev, qtbase5-dev-tools, qt5-qmake
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: nesflash
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, python3
+Recommends: udev
+Description: NES flash-cart programmer (Linux port of nes_flash_20250304.exe)
+ Qt GUI for the STM32-based NES flash-cartridge programmer (USB 0483:5751,
+ shown on Windows as "Flashkit Series Client V2.0"). It can dump the ROM
+ currently on the cartridge to a .nes file, write a .nes file (mappers 0-4
+ and 7) to the cartridge, back up and restore the 8 KiB battery save, and show
+ the cartridge info.
+ .
+ A udev rule is included so the logged-in user can access the programmer's
+ serial port and ModemManager leaves it alone.
+ .
+ nesflash writes its own boot loader to the cartridge. If you own the
+ Windows tool, nesflash-extract-stub copies its original loader out of
+ nes_flash_20250304.exe, and nesflash --stub uses it instead.

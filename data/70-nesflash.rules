@@ -1,0 +1,5 @@
+# NES flash-cart programmer (STM32 CDC-ACM, USB 0483:5751)
+# Give the logged-in user access to the serial port and keep ModemManager
+# from probing it (its AT commands would confuse the programmer).
+SUBSYSTEM=="usb", ATTR{idVendor}=="0483", ATTR{idProduct}=="5751", ENV{ID_MM_DEVICE_IGNORE}="1"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5751", ENV{ID_MM_DEVICE_IGNORE}="1", MODE="0660", GROUP="dialout", TAG+="uaccess", SYMLINK+="nesflash"

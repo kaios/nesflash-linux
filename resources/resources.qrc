@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/images">
+    <file alias="nesflash.png">../data/nesflash.png</file>
+  </qresource>
+  <qresource prefix="/data">
+    <!-- nesflash's own loader, built from loader/loader.s -->
+    <file>loader.bin</file>
+  </qresource>
+</RCC>

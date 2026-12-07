@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nesflash icon: a game cartridge with a lightning-bolt "flash" label.
+     Drawn for nesflash and placed in the public domain (CC0). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6478"/>
+      <stop offset="1" stop-color="#363c4c"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ec5d3"/>
+      <stop offset="1" stop-color="#1f6fd1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d365"/>
+      <stop offset="1" stop-color="#c99a2e"/>
+    </linearGradient>
+  </defs>
+  <!-- contacts -->
+  <rect x="58" y="196" width="140" height="40" rx="6" fill="#262a35"/>
+  <g fill="url(#gold)">
+    <rect x="68" y="206" width="12" height="26" rx="2"/>
+    <rect x="88" y="206" width="12" height="26" rx="2"/>
+    <rect x="108" y="206" width="12" height="26" rx="2"/>
+    <rect x="128" y="206" width="12" height="26" rx="2"/>
+    <rect x="148" y="206" width="12" height="26" rx="2"/>
+    <rect x="168" y="206" width="12" height="26" rx="2"/>
+  </g>
+  <!-- body -->
+  <path d="M44 34 a14 14 0 0 1 14 -14 h140 a14 14 0 0 1 14 14 v170 h-168 z" fill="url(#body)"/>
+  <rect x="44" y="196" width="168" height="10" fill="#2c3140"/>
+  <!-- grip ridges -->
+  <g fill="#2c3140">
+    <rect x="62" y="32" width="132" height="6" rx="3"/>
+    <rect x="62" y="44" width="132" height="6" rx="3"/>
+  </g>
+  <!-- label -->
+  <rect x="62" y="64" width="132" height="118" rx="10" fill="url(#label)"/>
+  <rect x="62" y="64" width="132" height="118" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="3"/>
+  <!-- lightning bolt -->
+  <path d="M138 74 L96 132 h28 l-10 42 l46 -62 h-30 z" fill="#ffd23f" stroke="#7a4b00" stroke-width="4" stroke-linejoin="round"/>
+</svg>

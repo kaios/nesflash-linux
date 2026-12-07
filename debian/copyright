@@ -1,0 +1,11 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: nesflash
+
+Files: *
+Copyright: 2026 nesflash local build
+License: public-domain
+ Reimplementation written from a Ghidra analysis of nes_flash_20250304.exe.
+ No code, data or images from the original program are included. The
+ cartridge loader (loader/loader.s, assembled into resources/loader.bin) and
+ the icon (data/nesflash.svg, data/nesflash.png) were written for nesflash.
+ Placed in the public domain.
